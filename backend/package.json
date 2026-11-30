@@ -16,6 +16,6 @@
   },
   "version": "1.0.0",
   "devDependencies": {
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   }
 }
